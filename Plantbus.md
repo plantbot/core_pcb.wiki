@@ -21,4 +21,7 @@ The header has 18 pins, arranged in two rows using standard connectors with 100 
 15. Core PCB microcontroller reset pin
 16. I²C data line
 17. Ground pin
-19. I²C clock line
+19. I²C clock linet pin
+1. I²C data line
+1. Ground pin
+1. I²C clock line
